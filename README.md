@@ -1,4 +1,4 @@
-# AWS Boto3 Cost & Resource Automation — 5 Scripts
+# AWS Boto3 Cost & Resource Automation — 15 Scripts
 
 ## Scripts
 1. `01_daily_aws_billing.py` — daily AWS spend for the last 7 days using Cost Explorer.
